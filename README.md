@@ -1,4 +1,4 @@
-# Richer Cousin
+# Buffalo Dip, But Lunch
 
 [![make.fun bounty](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700.svg)](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)
 [![rank](https://make.fun/badge/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700/kiloan145-byte/makefun-one-bowl-five-minutes/rank.svg)](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)
@@ -7,11 +7,13 @@
 Entry for the [make.fun](https://make.fun) bounty
 **[One Bowl, Five Minutes: Best High-Protein Snack](https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700)**.
 
-A creamy Greek yogurt and cottage cheese swirl carries tuna, chili crisp,
-cucumber crunch, soy egg halves and sesame — 42g protein in 5 minutes,
-no cooking, all everyday fridge-and-pantry ingredients.
+Rebuild: Buffalo chicken dip turned into lunch. One can of chicken,
+half a cup of cottage cheese, hot sauce and cheddar microwaved
+90 seconds till bubbling, topped with cold celery and tortilla-chip
+crunch — about 51g protein in 4 minutes, everyday ingredients,
+no hidden prep.
 
-> Greek yogurt + cottage cheese swirl, tuna, chili crisp, cucumber, soy egg halves, sesame: 42g protein, 5 minutes, tastes like a spicy poke bowl's richer cousin.
+> Buffalo chicken dip, but lunch: 1 can chicken, 1/2 cup cottage cheese, hot sauce, cheddar, microwaved 90s till bubbling; celery + chip crunch on top. 51g protein, 4 min, molten.
 
 ## Run
 
@@ -27,7 +29,7 @@ MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
 cat /tmp/out/entry.txt
 ```
 
-Standard library only; no dependencies. The line is 160 characters
+Standard library only; no dependencies. The line is 177 characters
 (limit: 180), validated by `main.py` before writing.
 
 ## License

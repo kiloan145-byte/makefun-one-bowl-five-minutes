@@ -1,8 +1,15 @@
 #!/usr/bin/env python3
-"""Richer Cousin — make.fun entry.
+"""Buffalo Dip, But Lunch — make.fun entry.
 
 Bounty: One Bowl, Five Minutes: Best High-Protein Snack
 https://make.fun/bounty/u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700
+
+Rebuild angle: a familiar Buffalo chicken dip turned into lunch.
+Exact amounts prove the protein, the 90-second microwave is the
+irreversible transformation (bubbling/molten), and cold celery plus
+tortilla-chip crunch contrast the hot bowl. Everyday pantry/fridge
+ingredients only, no hidden prep. Protein: canned chicken plus
+cottage cheese plus cheddar lands at about 51g.
 
 Writes the one-line recipe to $MAKEFUN_OUTPUT_DIR/entry.txt
 (default /output/entry.txt).
@@ -12,9 +19,9 @@ import os
 import sys
 
 LINE = (
-    "Greek yogurt + cottage cheese swirl, tuna, chili crisp, cucumber, "
-    "soy egg halves, sesame: 42g protein, 5 minutes, tastes like a spicy "
-    "poke bowl's richer cousin."
+    "Buffalo chicken dip, but lunch: 1 can chicken, 1/2 cup cottage "
+    "cheese, hot sauce, cheddar, microwaved 90s till bubbling; celery "
+    "+ chip crunch on top. 51g protein, 4 min, molten."
 )
 
 # Gate: entry.txt must be 1-180 characters, single line.
